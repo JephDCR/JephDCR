@@ -64,8 +64,14 @@ Fora do código: jogos FPS e livros de fantasia e romance.
 
 ### `$ git log --featured`
 
+```bash
+projeto : Portfolio_Novo
+sobre   : meu portfólio de projetos web
+link    : https://github.com/JephDCR/Portfolio_Novo
+```
+
 <a href="https://github.com/JephDCR/Portfolio_Novo">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JephDCR&repo=Portfolio_Novo&hide_border=false&bg_color=0A0E0A&border_color=39FF14&title_color=39FF14&text_color=9AD79A&icon_color=39FF14" alt="Portfolio Novo"/>
+  <img src="https://img.shields.io/badge/ver%20projeto-Portfolio__Novo-0A0E0A?style=flat-square&logo=github&logoColor=39FF14" alt="Ver Portfolio Novo"/>
 </a>
 
 ---
@@ -73,8 +79,7 @@ Fora do código: jogos FPS e livros de fantasia e romance.
 ### `$ gh stats --me`
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JephDCR&show_icons=true&count_private=true&hide_border=false&bg_color=0A0E0A&border_color=39FF14&title_color=39FF14&text_color=9AD79A&icon_color=39FF14&ring_color=39FF14" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JephDCR&layout=compact&hide_border=false&bg_color=0A0E0A&border_color=39FF14&title_color=39FF14&text_color=9AD79A" alt="Top Languages"/>
+  <img src="https://img.shields.io/github/followers/JephDCR?label=seguidores&style=flat-square&labelColor=0A0E0A&color=39FF14&logo=github&logoColor=39FF14" alt="Seguidores"/>
 </p>
 
 <p>
@@ -83,7 +88,7 @@ Fora do código: jogos FPS e livros de fantasia e romance.
 
 ### `$ git contributions --graph`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JephDCR&bg_color=0A0E0A&color=39FF14&line=39FF14&point=D0FFD0&area=true&area_color=39FF14&hide_border=true" alt="Gráfico de contribuições" width="100%"/>
+<img src="https://ghchart.rshah.org/39FF14/JephDCR" alt="Gráfico de contribuições" width="100%"/>
 
 ---
 
