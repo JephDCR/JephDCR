@@ -1,172 +1,101 @@
-<div align="center">
+<p align="center">
+  <b>Português</b> | <a href="README.en.md">English</a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Jo%C3%A3o%20Eduardo&fontSize=60&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=Estudante%20de%20TI%20%7C%20IT%20Student&descSize=20&descAlignY=60&descColor=FF00E6" width="100%" alt="Header João Eduardo"/>
+<p align="center">
+  <a href="https://github.com/JephDCR">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=39FF14&background=0A0E0A&center=true&vCenter=true&width=640&height=70&lines=joao%40github%3A~%24+whoami;Jo%C3%A3o+Eduardo;Estudante+de+TI+%7C+Web+%26+IA;%24+echo+%22vamos+construir+algo+incr%C3%ADvel%22" alt="Terminal typing animation"/>
+  </a>
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=00F5FF&center=true&vCenter=true&width=720&lines=Ol%C3%A1%2C+eu+sou+o+Jo%C3%A3o+Eduardo+%F0%9F%91%8B;Estudante+de+TI+%7C+Web+%26+IA+%F0%9F%9A%80;Construindo+sites+e+sistemas+web+%F0%9F%92%BB;Hello%2C+I'm+Jo%C3%A3o+Eduardo+%F0%9F%91%8B;IT+Student+%7C+Web+%26+AI+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=JephDCR&label=Visitas%20%2F%20Views&color=ff00e6&style=for-the-badge" alt="Contador de visitas"/>
-
-<br/><br/>
-
-> *"Todo grande projeto começa com uma ideia e a coragem de dar o primeiro passo."*
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=JephDCR&label=visitas&color=39FF14&labelColor=0A0E0A&style=flat-square" alt="Contador de visitas"/>
+</p>
 
 ---
 
-## 🇧🇷 Português
+### `$ whoami`
 
-### 👨‍💻 Sobre mim
+```bash
+joao-eduardo
+```
 
-- 🎓 Estudante de TI, cursando **Curso Técnico no SENAI**
-- 🌐 No curso, trabalho com **JavaScript, HTML e CSS**
-- ⚙️ Por conta própria, estou aprendendo **C++**
-- 📚 Faço cursos extras para me aprimorar na criação de **sites e sistemas web**
-- 🤖 Áreas de interesse: **Desenvolvimento Web** e **Inteligência Artificial**
-- 🎮 Fora do código: jogos **FPS** e livros de **fantasia e romance**
-- 🌱 Estou no começo da jornada, mas com muita vontade de evoluir todos os dias
+### `$ cat sobre.txt`
 
-### 🎯 Foco atual
+```bash
+Estudante de TI, cursando o Curso Técnico no SENAI.
+Na escola: JavaScript, HTML e CSS.
+Por conta própria: C++.
+Cursos extras para criar sites e sistemas web.
+Interesses: Desenvolvimento Web e Inteligência Artificial.
+Fora do código: jogos FPS e livros de fantasia e romance.
+```
 
-```js
-const joaoEduardo = {
-  estudando: ["Curso Técnico (SENAI)", "Cursos extras de Web"],
-  aprendendo: ["C++", "Sistemas web", "Noções de IA"],
-  objetivo: "Construir sites e sistemas web incríveis",
-  mentalidade: "Um passo de cada vez, todos os dias 🚀",
-};
+### `$ echo $FRASE`
+
+```bash
+"Todo grande projeto começa com uma ideia e a coragem de dar o primeiro passo."
+```
+
+### `$ cat status.json`
+
+```json
+{
+  "estudando": ["Curso Técnico (SENAI)", "Cursos extras de Web"],
+  "aprendendo": ["C++", "Sistemas web", "Noções de IA"],
+  "objetivo": "Construir sites e sistemas web incríveis",
+  "status": "evoluindo um commit de cada vez"
+}
 ```
 
 ---
 
-## 🇺🇸 English
+### `$ ls ./tecnologias`
 
-<details>
-<summary><b>👉 Click to read in English</b></summary>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-0A0E0A?style=flat-square&logo=html5&logoColor=39FF14" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-0A0E0A?style=flat-square&logo=css3&logoColor=39FF14" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JavaScript-0A0E0A?style=flat-square&logo=javascript&logoColor=39FF14" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/C++-0A0E0A?style=flat-square&logo=cplusplus&logoColor=39FF14" alt="C++"/>
+  <img src="https://img.shields.io/badge/Git-0A0E0A?style=flat-square&logo=git&logoColor=39FF14" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-0A0E0A?style=flat-square&logo=github&logoColor=39FF14" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS%20Code-0A0E0A?style=flat-square&logo=visualstudiocode&logoColor=39FF14" alt="VS Code"/>
+</p>
 
-<br/>
-
-### 👨‍💻 About me
-
-- 🎓 IT student, currently in a **Technical Course at SENAI**
-- 🌐 In class, I work with **JavaScript, HTML and CSS**
-- ⚙️ On my own, I'm learning **C++**
-- 📚 Taking extra courses to get better at building **websites and web systems**
-- 🤖 Areas of interest: **Web Development** and **Artificial Intelligence**
-- 🎮 Outside of code: **FPS** games and **fantasy and romance** books
-- 🌱 I'm at the beginning of the journey, eager to grow every single day
-
-### 🎯 Current focus
-
-```js
-const joaoEduardo = {
-  studying: ["Technical Course (SENAI)", "Extra web courses"],
-  learning: ["C++", "Web systems", "AI basics"],
-  goal: "Build amazing websites and web systems",
-  mindset: "One step at a time, every day 🚀",
-};
-```
-
-</details>
-
----
-
-## 🛠️ Tecnologias / Tech Stack
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3"/>
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS%20Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code"/>
-
-</div>
-
-### 🔭 Em foco / In focus
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Web-00F5FF?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Web"/>
-<img src="https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-FF00E6?style=for-the-badge&logo=openai&logoColor=0D1117" alt="IA"/>
-
-</div>
-
----
-
-## 🚀 Projeto em destaque / Featured Project
-
-<div align="center">
+### `$ git log --featured`
 
 <a href="https://github.com/JephDCR/Portfolio_Novo">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JephDCR&repo=Portfolio_Novo&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=FF00E6&text_color=FFFFFF" alt="Portfolio Novo"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JephDCR&repo=Portfolio_Novo&hide_border=false&bg_color=0A0E0A&border_color=39FF14&title_color=39FF14&text_color=9AD79A&icon_color=39FF14" alt="Portfolio Novo"/>
 </a>
-
-</div>
 
 ---
 
-## 📊 Estatísticas do GitHub / GitHub Stats
+### `$ gh stats --me`
 
-<div align="center">
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JephDCR&show_icons=true&count_private=true&hide_border=false&bg_color=0A0E0A&border_color=39FF14&title_color=39FF14&text_color=9AD79A&icon_color=39FF14&ring_color=39FF14" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JephDCR&layout=compact&hide_border=false&bg_color=0A0E0A&border_color=39FF14&title_color=39FF14&text_color=9AD79A" alt="Top Languages"/>
+</p>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=JephDCR&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=FF00E6&text_color=FFFFFF&count_private=true" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JephDCR&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF" alt="Top Languages"/>
+<p>
+  <img src="https://streak-stats.demolab.com?user=JephDCR&hide_border=false&background=0A0E0A&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakNum=D0FFD0&sideNums=D0FFD0&currStreakLabel=39FF14&sideLabels=9AD79A&dates=9AD79A" alt="GitHub Streak"/>
+</p>
 
-<br/>
+### `$ git contributions --graph`
 
-<img src="https://streak-stats.demolab.com?user=JephDCR&theme=radical&hide_border=true&background=0D1117&ring=FF00E6&fire=00F5FF&currStreakLabel=00F5FF" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## 📈 Gráfico de contribuições / Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JephDCR&bg_color=0D1117&color=00F5FF&line=FF00E6&point=FFFFFF&area=true&area_color=FF00E6&hide_border=true" alt="Contribution Graph" width="100%"/>
-
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JephDCR&bg_color=0A0E0A&color=39FF14&line=39FF14&point=D0FFD0&area=true&area_color=39FF14&hide_border=true" alt="Gráfico de contribuições" width="100%"/>
 
 ---
 
-## 🤝 Vamos conversar? / Let's connect
+### `$ ./contato.sh`
 
-<div align="center">
+<p>
+  <a href="https://github.com/JephDCR"><img src="https://img.shields.io/badge/GitHub-JephDCR-0A0E0A?style=flat-square&logo=github&logoColor=39FF14" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-eduardo-pereira-hilbert-617a8644a/"><img src="https://img.shields.io/badge/LinkedIn-0A0E0A?style=flat-square&logo=linkedin&logoColor=39FF14" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/joaoedu_ipsc/"><img src="https://img.shields.io/badge/Instagram-0A0E0A?style=flat-square&logo=instagram&logoColor=39FF14" alt="Instagram"/></a>
+  <a href="mailto:jeph130890@gmail.com"><img src="https://img.shields.io/badge/Email-0A0E0A?style=flat-square&logo=gmail&logoColor=39FF14" alt="Email"/></a>
+</p>
 
-<a href="https://github.com/JephDCR">
-  <img src="https://img.shields.io/badge/GitHub-JephDCR-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" alt="GitHub"/>
-</a>
-
-<!-- Descomente e edite as linhas abaixo quando quiser adicionar mais contatos -->
-<!--
-<a href="https://www.linkedin.com/in/SEU-USUARIO/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
-<a href="mailto:SEU-EMAIL@exemplo.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/>
-</a>
--->
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="Footer"/>
-
-**⭐ Obrigado por visitar meu perfil! / Thanks for visiting my profile! ⭐**
-
-</div>
-
+<p align="center">
+  <code>$ exit 0</code>
+</p>
