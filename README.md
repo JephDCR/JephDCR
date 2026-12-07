@@ -13,8 +13,6 @@
 <br/><br/>
 
 > *"Todo grande projeto começa com uma ideia e a coragem de dar o primeiro passo."*
->
-> *"Every great project starts with an idea and the courage to take the first step."*
 
 </div>
 
